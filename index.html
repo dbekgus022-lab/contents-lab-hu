@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Content Preview</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #0b0b0d;
+      --fg: #f2f2f3;
+      --muted: #9a9aa2;
+      --accent: #4f7cff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 1.5rem;
+      padding: 2rem 1rem;
+      background: var(--bg);
+      color: var(--fg);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+    h1 {
+      margin: 0;
+      font-size: 1.25rem;
+      font-weight: 600;
+      color: var(--muted);
+      letter-spacing: 0.02em;
+      text-transform: uppercase;
+    }
+    .player-wrap {
+      width: 100%;
+      max-width: 720px;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+      background: #000;
+    }
+    video {
+      width: 100%;
+      display: block;
+    }
+  </style>
+</head>
+<body>
+  <h1>Preview</h1>
+  <div class="player-wrap">
+    <video src="assets/videos/intro.mp4" controls preload="metadata" playsinline></video>
+  </div>
+</body>
+</html>
